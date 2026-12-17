@@ -2293,7 +2293,7 @@
           }
         });
         const rata = count > 0 ? Number((total / count).toFixed(2)) : 0;
-        const kok = (appData.nilaiKokurikuler[s.id] && appData.nilaiKokurikuler[s.id].nilai) ?? '-';
+        const kok = (appData.nilaiKokurikuler[s.id] && appData.nilaiKokurikuler[s.id].predikat) ? appData.nilaiKokurikuler[s.id].predikat : '-';
         const wk = appData.dataWaliKelas[s.id] || { sakit: 0, izin: 0, alpa: 0 };
         return { siswa: s, skorMapel, total, rata, kok, wk };
       });
